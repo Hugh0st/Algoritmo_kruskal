@@ -1,3 +1,0 @@
-# these are only for visualization purposes
-matplotlib
-networkx
